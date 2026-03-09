@@ -18,14 +18,14 @@ jobs:
         app-id: ${{ secrets.INTERNAL_GHA_APP_ID }}
         private-key: ${{ secrets.INTERNAL_GHA_APP_PRIVATE_KEY }}
         owner: Spaire-Tech
-        repositories: polar-python
+        repositories: spaire-python
 
     - name: Dispatch workflow
       uses: octokit/request-action@v2.x
       with:
         route: POST /repos/{owner}/{repo}/actions/workflows/{workflow_id}/dispatches
         owner: Spaire-Tech
-        repo: polar-python
+        repo: spaire-python
         workflow_id: code_samples.yml
         ref: main
         inputs: null

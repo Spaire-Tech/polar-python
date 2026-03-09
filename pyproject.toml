@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [tool.poetry]
-repository = "https://github.com/Spaire-Tech/polar-python.git"
+repository = "https://github.com/Spaire-Tech/spaire-python.git"
 packages = [
     { include = "spaire_sdk", from = "src" }
 ]
